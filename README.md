@@ -19,6 +19,35 @@ add it to a project. To use it in a ReelForge setup that doesn't list it, add `g
 
 Sub-folders become search tags: `sfx/whoosh/fast-01.wav` is tagged `whoosh`.
 
+## Music
+
+`music/` has 16 original tracks of about a minute each, every one with an intro, a main part and an ending:
+
+| Style                   | Tracks                                                         |
+| ----------------------- | -------------------------------------------------------------- |
+| Chill                   | Lo-fi Chill (85 BPM), Ambient Calm, Sad Piano (70 BPM)         |
+| Hip-hop                 | Boom Bap (90), Dark Trap (140), Phonk Drift (130)              |
+| Dance                   | House Groove (124), EDM Drop (128), Drum & Bass Rush (174)     |
+| Pop, retro, latin       | Upbeat Pop (120), Synthwave Night (110), Reggaeton Dembow (95) |
+| Indian                  | Desi Dhol (100), Devotional Raag (70, Raag Bhupali)            |
+| Cinematic and corporate | Epic Cinematic (100), Inspiring Rise (100)                     |
+
+They were composed and synthesised by [tools/generate_music.py](tools/generate_music.py) with numpy: no samples, loops
+or recordings from anywhere. The tracks and the script are dedicated to the public domain
+([CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)): use them anywhere, commercially too, without credit.
+They are mastered to -14 LUFS (the calm ones a little lower) with true peaks below -1 dBTP, and their BPM is in the
+library, so ReelForge can cut on the beat right away. If a platform's content-ID ever claims a video that uses one,
+dispute it with a link to this repository.
+
+To change a track or add one, edit the script and run it (Python 3.10+, numpy, ffmpeg with libmp3lame), then rebuild
+the manifest as described below. The same script always produces the same files.
+
+```bash
+python tools/generate_music.py --list
+python tools/generate_music.py                  # every track
+python tools/generate_music.py --only phonk     # just one
+```
+
 ## Adding files
 
 1. Put the file in the right folder.

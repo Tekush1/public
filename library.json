@@ -2,5 +2,337 @@
  "name": "ReelForge Library",
  "version": 1,
  "description": "Free media for ReelForge: stock video, overlays, music, sound effects and images.",
- "items": []
+ "items": [
+  {
+   "id": "music-ambient-calm",
+   "name": "Ambient Calm",
+   "type": "music",
+   "file": "music/ambient/ambient-calm.mp3",
+   "size": 1321798,
+   "sha256": "9b38416c2e8257f716e9abf368127a9a968c0ff010b13d3a45b050bd5df2857c",
+   "durationSec": 55.04,
+   "tags": [
+    "ambient",
+    "calm",
+    "peaceful",
+    "meditation",
+    "background"
+   ],
+   "thumb": "thumbs/music-ambient-calm.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-boom-bap",
+   "name": "Boom Bap",
+   "type": "music",
+   "file": "music/hiphop/boom-bap-90bpm.mp3",
+   "size": 1353766,
+   "sha256": "d505c4a0bf8a874104464c1c2da68fe41c4285ce2ac36caa5579b46644750876",
+   "durationSec": 56.372,
+   "bpm": 90,
+   "tags": [
+    "hiphop",
+    "hip-hop",
+    "groovy",
+    "vinyl",
+    "piano"
+   ],
+   "thumb": "thumbs/music-boom-bap.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-cinematic-epic",
+   "name": "Epic Cinematic",
+   "type": "music",
+   "file": "music/cinematic/cinematic-epic-100bpm.mp3",
+   "size": 1504241,
+   "sha256": "0b88fee485de098650d7cc3047db3d04934394e3f27507d66c67acdffd5aa2cd",
+   "durationSec": 62.642,
+   "bpm": 100,
+   "tags": [
+    "cinematic",
+    "epic",
+    "trailer",
+    "dramatic",
+    "orchestral"
+   ],
+   "thumb": "thumbs/music-cinematic-epic.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-desi-dhol",
+   "name": "Desi Dhol",
+   "type": "music",
+   "file": "music/desi/desi-dhol-100bpm.mp3",
+   "size": 1455956,
+   "sha256": "508dba11ff7bcf5dc42d425ff11d05492f4de42933970546754efd972b5a330e",
+   "durationSec": 60.63,
+   "bpm": 100,
+   "tags": [
+    "desi",
+    "bhangra",
+    "festive",
+    "indian",
+    "wedding"
+   ],
+   "thumb": "thumbs/music-desi-dhol.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-devotional-raag",
+   "name": "Devotional Raag",
+   "type": "music",
+   "file": "music/devotional/devotional-raag-70bpm.mp3",
+   "size": 1520543,
+   "sha256": "eb756c3a83a759b966bff90fe8c9d87e8a14d3bb61ed3a7dea6b562214e1b1a0",
+   "durationSec": 63.321,
+   "bpm": 70,
+   "tags": [
+    "devotional",
+    "bhakti",
+    "indian",
+    "flute",
+    "tanpura",
+    "peaceful"
+   ],
+   "thumb": "thumbs/music-devotional-raag.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-dnb-rush",
+   "name": "Drum & Bass Rush",
+   "type": "music",
+   "file": "music/dnb/dnb-rush-174bpm.mp3",
+   "size": 1464113,
+   "sha256": "05b154d9f559709a927b045e8a79ae98ee9d415afb93ed32da8accd9dc8c78af",
+   "durationSec": 60.97,
+   "bpm": 174,
+   "tags": [
+    "dnb",
+    "fast",
+    "energetic",
+    "liquid"
+   ],
+   "thumb": "thumbs/music-dnb-rush.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-edm-drop",
+   "name": "EDM Drop",
+   "type": "music",
+   "file": "music/edm/edm-drop-128bpm.mp3",
+   "size": 1603912,
+   "sha256": "136298cd4c67e42770bb6cdda5918a0865333470cb34b64b5116d43f4f8554f3",
+   "durationSec": 66.795,
+   "bpm": 128,
+   "tags": [
+    "edm",
+    "energetic",
+    "build-up",
+    "drop",
+    "festival"
+   ],
+   "thumb": "thumbs/music-edm-drop.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-house-groove",
+   "name": "House Groove",
+   "type": "music",
+   "file": "music/edm/house-groove-124bpm.mp3",
+   "size": 1374456,
+   "sha256": "c74f279541e91644b212c53c24afdc5048801ca5393ea82ba94c5156d97c31d9",
+   "durationSec": 57.234,
+   "bpm": 124,
+   "tags": [
+    "edm",
+    "house",
+    "dance",
+    "groovy"
+   ],
+   "thumb": "thumbs/music-house-groove.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-inspiring-rise",
+   "name": "Inspiring Rise",
+   "type": "music",
+   "file": "music/corporate/inspiring-rise-100bpm.mp3",
+   "size": 1480417,
+   "sha256": "0fadf91c4f98b6602153402d8b7282785886d1300093ea842fc3b62295c8f2f5",
+   "durationSec": 61.649,
+   "bpm": 100,
+   "tags": [
+    "corporate",
+    "motivational",
+    "uplifting",
+    "piano",
+    "vlog"
+   ],
+   "thumb": "thumbs/music-inspiring-rise.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-lofi-chill",
+   "name": "Lo-fi Chill",
+   "type": "music",
+   "file": "music/lofi/lofi-chill-85bpm.mp3",
+   "size": 1699838,
+   "sha256": "4768a0f161dcb04d0c59029bd86f65342d6537a17e308ecc1e6165c0462c18ae",
+   "durationSec": 70.792,
+   "bpm": 85,
+   "tags": [
+    "lofi",
+    "chill",
+    "relaxed",
+    "study",
+    "jazzy"
+   ],
+   "thumb": "thumbs/music-lofi-chill.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-phonk-drift",
+   "name": "Phonk Drift",
+   "type": "music",
+   "file": "music/phonk/phonk-drift-130bpm.mp3",
+   "size": 1136848,
+   "sha256": "b01a2ab34102d24333259e976e1ad83b4a6fe5cb5d2ff708059cb76208956822",
+   "durationSec": 47.334,
+   "bpm": 130,
+   "tags": [
+    "phonk",
+    "aggressive",
+    "cowbell",
+    "car",
+    "808"
+   ],
+   "thumb": "thumbs/music-phonk-drift.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-pop-upbeat",
+   "name": "Upbeat Pop",
+   "type": "music",
+   "file": "music/pop/pop-upbeat-120bpm.mp3",
+   "size": 1225870,
+   "sha256": "402fe90b5fa1397b5b2152d7d8fad003b2679385371202aeb8c1f4f353f32144",
+   "durationSec": 51.043,
+   "bpm": 120,
+   "tags": [
+    "pop",
+    "happy",
+    "bright",
+    "summer",
+    "vlog"
+   ],
+   "thumb": "thumbs/music-pop-upbeat.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-reggaeton-dembow",
+   "name": "Reggaeton Dembow",
+   "type": "music",
+   "file": "music/latin/reggaeton-dembow-95bpm.mp3",
+   "size": 1528689,
+   "sha256": "72c3c0dccf26d3f0ac8d602f41438af613b1c6ff7cae6af271de178261a0ab70",
+   "durationSec": 63.66,
+   "bpm": 95,
+   "tags": [
+    "latin",
+    "reggaeton",
+    "dance",
+    "dembow"
+   ],
+   "thumb": "thumbs/music-reggaeton-dembow.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-sad-piano",
+   "name": "Sad Piano",
+   "type": "music",
+   "file": "music/piano/sad-piano-70bpm.mp3",
+   "size": 1544356,
+   "sha256": "bbea0f34f8b001ee5f8800f6474dec1862e2384c26f257f2a80ab028b25b1aa3",
+   "durationSec": 64.313,
+   "bpm": 70,
+   "tags": [
+    "piano",
+    "sad",
+    "emotional",
+    "calm"
+   ],
+   "thumb": "thumbs/music-sad-piano.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-synthwave-night",
+   "name": "Synthwave Night",
+   "type": "music",
+   "file": "music/synthwave/synthwave-night-110bpm.mp3",
+   "size": 1330580,
+   "sha256": "ce7e49a335c8d0ddb4b1b09913d86e2b95d4cd4d92639d859db1c5ffaad1aba5",
+   "durationSec": 55.406,
+   "bpm": 110,
+   "tags": [
+    "synthwave",
+    "retro",
+    "80s",
+    "night",
+    "drive"
+   ],
+   "thumb": "thumbs/music-synthwave-night.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  },
+  {
+   "id": "music-trap-dark",
+   "name": "Dark Trap",
+   "type": "music",
+   "file": "music/trap/trap-dark-140bpm.mp3",
+   "size": 1143741,
+   "sha256": "1e4e3dd2bfd716f0bd912bf9c1edc1d05178bffbd126cb8a86a9a9d7e2418737",
+   "durationSec": 47.621,
+   "bpm": 140,
+   "tags": [
+    "trap",
+    "dark",
+    "hard",
+    "808"
+   ],
+   "thumb": "thumbs/music-trap-dark.jpg",
+   "license": "CC0-1.0",
+   "author": "ReelForge Library",
+   "source": "https://github.com/Tekush1/public/blob/main/tools/generate_music.py"
+  }
+ ]
 }
